@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "fullstack-academy",
-    "slug": "fullstack-academy",
+    "name": "StackSprint Academy",
+    "slug": "stacksprint-academy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
